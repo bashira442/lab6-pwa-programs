@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="description" content="Каталог программ (Вариант 5) — PWA с офлайн-доступом" />
+  <title>Каталог программ — PWA</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./images/icon-192.png" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <img src="./images/logo.png" alt="Логотип каталога программ" class="logo" />
+      <div>
+        <h1>Каталог программного обеспечения</h1>
+        <p class="subtitle">Вариант 5 · Прогрессивное веб-приложение (PWA)</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>7-Zip (Архиватор)</h2>
+      <p><strong>Тип:</strong> Утилита сжатия данных</p>
+      <p><strong>Лицензия:</strong> Бесплатная (LGPL)</p>
+      <p><strong>ОС:</strong> Windows, Linux</p>
+      <p class="desc">
+        Компактный архиватор с поддержкой форматов 7z, ZIP, TAR и высокой степенью сжатия.
+      </p>
+      <button id="checkBtn" type="button" class="btn">Проверить статус пакета</button>
+      <p id="statusOutput" class="status" role="status">Статус: ожидает проверки</p>
+    </section>
+
+    <footer class="footer">
+      <span id="networkBadge" class="badge">Сеть: проверка...</span>
+    </footer>
+  </main>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
